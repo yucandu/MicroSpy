@@ -1,0 +1,65 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "PlatformIO build",
+			"type": "shell",
+			"command": "C:\\Users\\moeburn\\.platformio\\penv\\Scripts\\platformio.exe run",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [
+				"$gcc"
+			]
+		},
+		{
+			"label": "PlatformIO upload",
+			"type": "shell",
+			"command": "C:\\Users\\moeburn\\.platformio\\penv\\Scripts\\platformio.exe run --target upload",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [
+				"$gcc"
+			]
+		},
+		{
+			"label": "PlatformIO build",
+			"type": "shell",
+			"command": "C:\\Users\\moeburn\\.platformio\\penv\\Scripts\\platformio.exe run",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [
+				"$gcc"
+			]
+		},
+		{
+			"label": "PlatformIO build",
+			"type": "shell",
+			"command": "C:\\Users\\moeburn\\.platformio\\penv\\Scripts\\platformio.exe run",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [
+				"$gcc"
+			]
+		},
+		{
+			"label": "PlatformIO build",
+			"type": "shell",
+			"command": "C:\\Users\\moeburn\\.platformio\\penv\\Scripts\\platformio.exe run",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [
+				"$gcc"
+			]
+		},
+		{
+			"label": "PlatformIO upload",
+			"type": "shell",
+			"command": "C:\\Users\\moeburn\\.platformio\\penv\\Scripts\\platformio.exe run --target upload --upload-port COM60",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [
+				"$gcc"
+			]
+		}
+	]
+}

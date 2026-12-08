@@ -1,0 +1,1 @@
+A $10 power profiler based on an INA228 running on an ESP32S3.  Can either profile on-device with its LCD screen, with accurate avg values but poor resolution on the chart, or can profile over COM port to a PC running a python script which can capture every single 50uS conversion and chart them all.
